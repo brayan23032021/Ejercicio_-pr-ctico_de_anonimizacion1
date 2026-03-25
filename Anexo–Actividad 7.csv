@@ -1,0 +1,47 @@
+Nombre completo;Edad;Género;Código postal;Diagnóstico;Ingresos anuales;Teléfono
+Juan Pérez Gómez;45;Masculino;28001;Diabetes tipo 2;$ 55,00;612345678
+María García López;32;Femenino;28010;Hipertensión arterial;$ 42,00;612345679
+Carlos Rodríguez Torres;68;Masculino;28020;Enfermedad pulmonar obstructiva crónica;$ 36,00;612345670
+Ana Martínez Sánchez;51;Femenino;28030;Cáncer de mama;$ 72,00;612345671
+Pedro Ramírez Gutiérrez;24;Masculino;28040;Asma;$ 28,00;612345672
+Laura Fernández Jiménez;39;Femenino;28050;Migraña;$ 48,00;612345673
+Javier Gómez Navarro;56;Masculino;28060;Insuficiencia cardíaca;$ 60,00;612345674
+Sofía Hernández Castro;27;Femenina;28070;Depresión;$ 35,00;612345675
+Miguel Torres Vázquez;62;Masculino;28080;Diabetes tipo 1;$ 42,00;612345676
+Lucía Ruiz Álvarez;49;Femenino;28090;Fibromialgia;$ 58,00;612345677
+Andrés Díaz Moreno;37;Masculino;28100;Trastorno de ansiedad;$ 45,00;612345678
+Marta Gutiérrez Muñoz;41;Femenino;28110;Artritis reumatoide;$ 51,00;612345679
+David Jiménez Sáenz;29;Masculino;28120;Trastorno por déficit de atención e hiperactividad;$ 33,00;612345670
+Claudia Blanco Prieto;58;Femenino;28130;Enfermedad de Alzheimer;$ 48,00;612345671
+Sergio Martín Benítez;71;Masculino;28140;Insuficiencia renal crónica;$ 39,00;612345672
+Mónica Ortiz Mendoza;48;Femenino;28150;Esclerosis múltiple;$ 62,00;612345673
+Jorge Cano Serrano;34;Masculino;28160;Trastorno bipolar;$ 44,00;612345674
+Elena Gil Muñoz;53;Femenina;28170;Obesidad;$ 65,00;612345675
+Raúl Vázquez Herrero;43;Masculino;28180;Enfermedad de Parkinson;$ 57,00;612345676
+Cristina Romero Santos;26;Femenino;28190;Trastorno alimenticio;$ 31,00;612345677
+Álvaro Sánchez Lozano;59;Masculino;28200;Cáncer de pulmón;$ 52,00;612345678
+Beatriz Moreno Gallego;30;Femenino;28210;Trastorno obsesivo-compulsivo;$ 38,00;612345679
+Víctor Cabrera Rubio;66;Masculino;28220;Enfermedad de Crohn;$ 47,00;612345670
+Carla Garrido Vega;22;Femenina;28230;Asma;$ 27,00;612345671
+Ignacio Pardo Olmo;47;Masculino;28240;Infarto agudo de miocardio;$ 63,00;612345672
+Pilar Prieto Herrera;55;Femenino;28250;Diabetes gestacional;$ 49,00;612345673
+Fernando Giménez Sáez;42;Masculino;28260;Trastorno de estrés postraumático;$ 54,00;612345674
+Sara Moya Marín;36;Femenina;28270;Enfermedad celíaca;$ 46,00;612345675
+Daniel Gallardo Molina;61;Masculino;28280;Cáncer de próstata;$ 43,00;612345676
+Alicia Ramos Crespo;28;Femenino;28290;Trastorno de ansiedad generalizada;$ 34,00;612345677
+Adrián Soler Gil;52;Masculino;28300;Hipertensión arterial pulmonar;$ 67,00;612345678
+Laura Calvo Ruiz;44;Femenina;28310;Endometriosis;$ 59,00;612345679
+Diego Sánchez Robles;31;Masculino;28320;Trastorno obsesivo-compulsivo;$ 41,00;612345670
+Sonia Gómez Molina;57;Femenino;28330;Insuficiencia cardíaca congestiva;$ 53,00;612345671
+Óscar Vidal Torres;65;Masculino;28340;Enfermedad de Alzheimer;$ 40,00;612345672
+Nuria López Ramírez;38;Femenina;28350;Síndrome de intestino irritable;$ 50,00;612345673
+Mario Castillo Carrasco;25;Masculino;28360;Asma;$ 30,00;612345674
+Inés Muñoz Navarro;54;Femenino;28370;Cáncer de ovario;$ 69,00;612345675
+Rubén Pascual Jiménez;46;Masculino;28380;Enfermedad de Crohn;$ 61,00;612345676
+Patricia Cano Herrero;33;Femenina;28390;Trastorno bipolar;$ 45,00;612345677
+Alejandro Prieto Molina;67;Masculino;28400;Enfermedad pulmonar obstructiva crónica;$ 37,00;612345678
+Natalia Calvo Garrido;40;Femenino;28410;Artritis reumatoide;$ 56,00;612345679
+Manuel Mora Santos;60;Masculino;28420;Cáncer de colon;$ 49,00;612345670
+Cristina Sáez Vega;35;Femenina;28430;Esclerosis múltiple;$ 52,00;612345671
+Pablo Crespo Marín;50;Masculino;28440;Infarto agudo de miocardio;$ 64,00;612345672
+Carmen Ortiz Blanco;23;Femenina;28450;Asma;$ 29,00;612345673
